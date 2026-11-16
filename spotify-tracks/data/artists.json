@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-11-09T07:01:32.908Z",
+  "generated_at": "2026-11-16T07:05:57.162Z",
   "artists": [
     {
       "name": "back number",
       "spotify_name": "back number",
       "spotify_url": "https://open.spotify.com/artist/6rs1KAoQnFalSqSU4LTh8g",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02fd363d834b815375814ae78e",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02e09353d6028fda18c3699085",
       "track": {
-        "name": "水平線",
-        "spotify_url": "https://open.spotify.com/track/3RvdkNMcSy71m0aT6UF9Uf"
+        "name": "ハッピーエンド",
+        "spotify_url": "https://open.spotify.com/track/4GqO80eGXA542oTvlYv4LS"
       }
     },
     {
       "name": "なとり",
       "spotify_name": "なとり",
       "spotify_url": "https://open.spotify.com/artist/3lagKxU3X84fGgnH9gekjy",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e022f8fec1c6704b73f89e77e79",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02d29582617459e5bb81bd90a6",
       "track": {
-        "name": "プロポーズ",
-        "spotify_url": "https://open.spotify.com/track/2VmWOZiKDnLq373THopgWC"
+        "name": "Overdose",
+        "spotify_url": "https://open.spotify.com/track/2Dzzhb1oV5ckgOjWZLraIB"
       }
     },
     {
       "name": "スピッツ",
       "spotify_name": "SPITZ",
       "spotify_url": "https://open.spotify.com/artist/5kjGRHClVacSyllOUqU1S0",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e0216aeaa20fccbe7ef8e32f876",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02ca6cb1176913264c1f402f68",
       "track": {
-        "name": "ロビンソン",
-        "spotify_url": "https://open.spotify.com/track/0sVnyL71jTOuMt9TZ59bws"
+        "name": "チェリー",
+        "spotify_url": "https://open.spotify.com/track/1ihCiJaXRl4f6Sy4LJov5z"
       }
     }
   ]
